@@ -1,301 +1,284 @@
+button{
+    background-color: transparent;
+    outline: none;
+    border: none;
+}
+
 .product-item {
-	background-color: gray;
-	display: inline-block;
-	height: 25px;
-	padding: 5px;
-	border-radius: 5px;
+    background-color: gray;
+    display: inline-block;
+    height: 25px;
+    padding: 5px;
+    border-radius: 5px;
 }
+
 body{
-	background-color: grey;
+    background-color: grey;
 }
-
-
 
 *{
-	box-sizing: border-box;
+    box-sizing: border-box;
 }
 
-
-
 .amount {
-	background-color: yellow;
-	border-radius: 10px;
-	
-	display: inline-block;
-	height: 20px;
-	width: 20px;
-	text-align: center;
+    background-color: yellow;
+    border-radius: 10px;
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    text-align: center;
 }
 
 .badge{
-	position: fixed;
-	left: 5%;
-	bottom: -65px;
-	border-top-left-radius: 15px;
-	border-top-right-radius: 15px;
-	background-color: #af00da;
-	color: white;
-	font-weight: bolder;
-	padding: 0 20px;
-	height: 130px;
-	transition: all .5s ease-in-out;
+    position: fixed;
+    left: 5%;
+    bottom: -65px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    background-color: #af00da;
+    color: white;
+    font-weight: bolder;
+    padding: 0 20px;
+    height: 130px;
+    transition: all .5s ease-in-out;
 }
 
 .badge .badge-title{
-	font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 30px;
     font-weight: 700;
     color: white;
 }
 
 .badge p{
-	font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 15px;
-	font-weight: normal;
-    color: white;	
-	height: 50%;
+    font-weight: normal;
+    color: white;
+    height: 50%;
 }
 
 .badge p name{
-	font-size: 20px;
-	font-weight: 300;
+    font-size: 20px;
+    font-weight: 300;
 }
 
 .badge:hover{
-	background-color: #4c01da;
-	bottom: 0;
+    background-color: #4c01da;
+    bottom: 0;
 }
-
-
 
 @media print {
-	.badge{
-		background-color: #fff;
-		border: 1px solid #4c01da;
-		bottom: 0;
-		height: 70px;
-	}
-	.badge .badge-title{
-		display: none;
-	}
-  }
+    .badge{
+        background-color: #fff;
+        border: 1px solid #4c01da;
+        bottom: 0;
+        height: 70px;
+    }
 
+    .badge .badge-title{
+        display: none;
+    }
+}
 
-
-  .basket-container{
-	display: flex;
-	justify-content: center;
-	padding-top: 100px;
-  }
-
+.basket-container{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
 
 .left-block input, button{
-    vertical-align:middle;
+    vertical-align: middle;
 }
-
 
 .left-block-first-line{
-	display: flex;
-	justify-content: center;
-	margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
 }
 
-
 .left-block-first-line button{
-	padding: 10px 20px;
-	outline: none;
-	border: none;
-	background-color: blue;
-	color: white;
-	font-family: Arial, sans-serif;
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-family: Arial, sans-serif;
     font-size: 15px;
-	font-weight: 600;
-	width: 20%;
+    font-weight: 600;
+    width: 20%;
 }
 
 .left-block-first-line input{
-	padding: 0;
-	margin: 0;
-	outline: none;
-	border: 1px solid grey;
-	padding: 10px 20px;
-	width: 40%;
+    padding: 0;
+    margin: 0;
+    outline: none;
+    border: 1px solid grey;
+    padding: 10px 20px;
+    width: 40%;
 }
 
-.left-block {
-	background-color: #fff;
-	border-radius: 7px;
-	width: 40%;
-	height: 300px;
-	padding-top: 20px;
-	
+.left-block{
+    background-color: #fff;
+    border-radius: 7px;
+    width: 40%;
+    height: 500px;
+    padding-top: 20px;
 }
-
 
 .right-block{
-	background-color: #fff;
-	border-radius: 7px;
-	width: 30%;
-	height: 300px;
-	padding-top: 20px;
-	margin-left: 20px;
+    background-color: #fff;
+    border-radius: 7px;
+    width: 30%;
+    height: 500px;
+    padding-top: 20px;
+    margin-left: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: 550;
 }
 
 .left-block-products{
-	display: flex;
-	justify-content: center;
-	flex-direction: column;
-	align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
 }
 
 .left-block-products-first-line{
-	justify-content: center;
-	display: flex;
-	justify-content: space-between;
-	width: 60%;
-	margin-bottom: 20px;
+    justify-content: center;
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    margin-bottom: 20px;
 }
 
 .left-block .product-name{
-	font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 15px;
-	font-weight: 550;
-	color: black;
-	padding: 5px;
+    font-weight: 550;
+    color: black;
+    padding: 5px;
 }
 
 .left-block .product-count{
-		background-color: grey;
-		padding: 5px 10px;
-		font-family: Arial, sans-serif;
-		font-size: 15px;
-		font-weight: 550;
-		color: black;
-	border-radius: 5px;
-	display: flex;
-
+    background-color: grey;
+    padding: 5px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    color: black;
+    border-radius: 5px;
+    display: flex;
 }
 
 .product-center{
-	display: flex;
+    display: flex;
 }
 
 .product-center .count-number{
-	background-color: grey;
-	padding: 5px 10px;
-	font-family: Arial, sans-serif;
-	font-size: 15px;
-	font-weight: 550;
-	color: black;
-border-radius: 5px;
+    background-color: grey;
+    padding: 5px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    color: black;
+    border-radius: 5px;
 }
-
 
 .product-center .count-minus{
-	background-color: red;
-	padding: 5px 10px;
-	font-family: Arial, sans-serif;
-	font-size: 15px;
-	font-weight: 550;
-	color: white;
-border-radius: 50%;	
-margin-right: 5px;
+    background-color: red;
+    padding: 5px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    color: white;
+    border-radius: 50%;
+    margin-right: 5px;
 }
 
-
 .product-center .count-plus{
-	background-color: green;
-	padding: 5px 10px;
-	font-family: Arial, sans-serif;
-	font-size: 15px;
-	font-weight: 550;
-	color: white;
-border-radius: 50%;	
-margin-left: 5px;
-
+    background-color: green;
+    padding: 5px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    color: white;
+    border-radius: 50%;
+    margin-left: 5px;
 }
 
 .product-name{
- width: 50px;
+    width: 50px;
 }
 
-
-
 .product-status button{
-	width: 150px;
+    width: 150px;
 }
 
 .left-block .product-status button{
-	outline: none;
-	border: 1px solid grey;
-	border-radius: 5px;
-	font-family: Arial, sans-serif;
+    outline: none;
+    border: 1px solid grey;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
     font-size: 15px;
-	font-weight: 550;
-	color: black;
-	box-shadow: 0px 2px 2px rgb(158, 157, 157);
-	padding: 5px 20px;	
+    font-weight: 550;
+    color: black;
+    box-shadow: 0px 2px 2px rgb(158, 157, 157);
+    padding: 5px 20px;
 }
 
 .products-line .product-inline p{
-	font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
     color: black;
-	background-color: grey;
-	width: 150px;
-	padding: 10px;
-	border-radius: 5px;
-	margin-right: 10px;
+    background-color: grey;
+    width: 150px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
 }
 
 .right-block{
-	padding: 20px;
+    padding: 20px;
 }
-
 
 .products-line .product-inline p button{
-	background-color: orange;
-	padding: 5px 10px;
-	font-family: Arial, sans-serif;
-	font-weight: 550;
-	color: white;
-border-radius: 50%;	
-border: none;
-outline: none;
-}
-
-.right-block{
-	font-family: Arial, sans-serif;
-	font-weight: 550;
+    background-color: orange;
+    padding: 5px 10px;
+    font-family: Arial, sans-serif;
+    font-weight: 550;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    outline: none;
 }
 
 .products-line{
-	display: flex; 
+    display: flex;
 }
 
 .right-block h1{
- font-size: 25px;
+    font-size: 25px;
 }
 
 @media screen and (max-width:1000px){
-	.basket-container{
-		flex-direction: column;
-		justify-content: center;
-		align-items: center;
-	}
-	.left-block{
-		width: 60%;
-		margin-bottom: 20px;
-	}
+    .basket-container{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
 
-	.right-block{
-		width: 60%;
-		margin-left: 0;
-	}
+    .left-block{
+        width: 60%;
+        margin-bottom: 20px;
+    }
+
+    .right-block{
+        width: 60%;
+        margin-left: 0;
+    }
 }
-
-
 
 button{
     position: relative;
@@ -313,14 +296,42 @@ button::after{
     color: white;
     padding: 8px 12px;
     border-radius: 10px;
-	opacity: 0;
+    opacity: 0;
     visibility: hidden;
-    transition:all .3s ease;
+    transition: all .3s ease;
 }
 
 button:hover::after{
     opacity: 1;
     visibility: visible;
-
     transform: translateX(-50%) scale(1);
+}
+
+.delete-btn{
+    background-color: red;
+    color: white;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.edit-input{
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    padding: 5px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    outline: none;
+    width: 120px;
+}
+
+.disabled {
+    opacity: 0.4;
+    pointer-events: none;
 }
