@@ -177,14 +177,14 @@ function createProduct(item){
             <div class="count-minus">-</div>
 
             <div class="count-number">
-                <button>${item.count}</button>
+                <button data-tooltip="Кількість">${item.count}</button>
             </div>
 
             <div class="count-plus">+</div>
         </div>
 
         <div class="product-status">
-            <button>${item.bought ? 'Не куплено' : 'Куплено'}</button>
+            <button data-tooltip="Змінити статус">${item.bought ? 'Не куплено' : 'Куплено'}</button>
         </div>
 
         <div class="delete-btn">✕</div>
